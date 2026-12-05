@@ -4,7 +4,7 @@
 **Institution Name:** VIT Bhopal University
 **College Roll Number:** 23BAI10552
 **GitHub Repository Link:** https://github.com/VIDHI-SONI2906/yubi-challenge-bond-pricer
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** a34c05878d5ded952b26d34053ef1630a90fe06a
 
 ## 1. Problem Definition
 Price fixed-rate bullet bonds deterministically from term sheets: coupon, frequency, issue/maturity,
