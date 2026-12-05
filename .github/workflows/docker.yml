@@ -1,0 +1,9 @@
+name: docker-build
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t yubi-bond-pricer .
+      - run: docker run --rm yubi-bond-pricer --input /app/data/sample_bonds.csv --benchmark 20000
